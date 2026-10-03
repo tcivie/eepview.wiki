@@ -33,7 +33,7 @@ This wiki is generated from docs/wiki in the repository. Edit it there, in a PR.
 | Browser shell | shipped | [Browser shell](browser-shell) | [#29](https://github.com/tcivie/eepview/pull/29) |
 | IPC contract | shipped | [IPC contract](ipc-contract) | [#29](https://github.com/tcivie/eepview/pull/29) |
 | No-leak architecture | shipped | [No-leak architecture](no-leak-architecture) | [#29](https://github.com/tcivie/eepview/pull/29) |
-| Leak test | in progress | [Leak test](leak-test) | branch `test/leak-harness` |
+| Leak test | shipped | [Leak test](leak-test) | [#41](https://github.com/tcivie/eepview/pull/41) |
 | Release pipeline | shipped | [Release pipeline](release-pipeline) | [#14](https://github.com/tcivie/eepview/pull/14) |
 | Reproducible builds | shipped | [Reproducible builds](reproducible-builds) | [#37](https://github.com/tcivie/eepview/pull/37) |
 | Release and support | in progress | [Release and support](release-and-support) | [#37](https://github.com/tcivie/eepview/pull/37) |
