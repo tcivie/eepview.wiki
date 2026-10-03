@@ -10,7 +10,7 @@ This wiki is generated from docs/wiki in the repository. Edit it there, in a PR.
 | Browser shell | in progress | [Browser shell](browser-shell) | branch `feat/browser-shell` |
 | No-leak architecture | in progress | [No-leak architecture](no-leak-architecture) | branch `feat/browser-shell` |
 | Leak test | in progress | [Leak test](leak-test) | branch `test/leak-harness` |
-| Release pipeline | in progress | [Release pipeline](release-pipeline) | [branch ci/release](https://github.com/tcivie/eepview/tree/ci/release) |
+| Release pipeline | shipped | [Release pipeline](release-pipeline) | [#14](https://github.com/tcivie/eepview/pull/14) |
 | Coverage | in progress | [Coverage](coverage) | [branch ci/coverage](https://github.com/tcivie/eepview/tree/ci/coverage) |
 | Brand | in progress | [Brand](brand) | [#11](https://github.com/tcivie/eepview/pull/11) |
 
