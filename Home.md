@@ -37,6 +37,7 @@ This wiki is generated from docs/wiki in the repository. Edit it there, in a PR.
 | Site icons | shipped | [Site icons](site-icons) | [#53](https://github.com/tcivie/eepview/pull/53) |
 | Robustness tests | in progress | [Robustness tests](robustness-tests) | [#52](https://github.com/tcivie/eepview/pull/52) |
 | Leak test | shipped | [Leak test](leak-test) | [#41](https://github.com/tcivie/eepview/pull/41) |
+| Fuzzing | in progress | [Fuzzing](fuzzing) | [#62](https://github.com/tcivie/eepview/pull/62) |
 | Release pipeline | shipped | [Release pipeline](release-pipeline) | [#14](https://github.com/tcivie/eepview/pull/14) |
 | Reproducible builds | shipped | [Reproducible builds](reproducible-builds) | [#37](https://github.com/tcivie/eepview/pull/37) |
 | Release and support | in progress | [Release and support](release-and-support) | [#37](https://github.com/tcivie/eepview/pull/37) |
