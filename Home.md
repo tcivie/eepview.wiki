@@ -39,7 +39,21 @@ This wiki is generated from docs/wiki in the repository. Edit it there, in a PR.
 - [Decisions](decisions)
 - [Going public](going-public)
 
+## Project governance
+
+- [Governance](governance)
+- [Roles](roles)
+- [Access continuity](access-continuity)
+- [Security requirements](security-requirements)
+- [Assurance case](assurance-case)
+- [Vulnerability response](vulnerability-response)
+- [Coding standards](coding-standards)
+- [Testing policy](testing-policy)
+- [Release and support](release-and-support)
+- [Security review](security-review)
+
 ## Policies
+
 
 - [README](https://github.com/tcivie/eepview/blob/main/README.md)
 - [Security policy](https://github.com/tcivie/eepview/blob/main/SECURITY.md)
