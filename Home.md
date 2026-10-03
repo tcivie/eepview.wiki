@@ -2,6 +2,21 @@
 
 This wiki is generated from docs/wiki in the repository. Edit it there, in a PR. Each PR that changes a feature updates its page. See [AGENTS.md](https://github.com/tcivie/eepview/blob/main/AGENTS.md).
 
+## User guide
+
+- [Install](install)
+- [First run](first-run)
+- [Using eepview](using-eepview)
+- [Privacy and security](privacy-and-security)
+- [Troubleshooting](troubleshooting)
+- [FAQ](faq)
+
+## Developer guide
+
+- [Developer guide](developer-guide)
+
+## Features
+
 | Feature | Status | Page | Added in |
 | --- | --- | --- | --- |
 | CI and quality gates | shipped | [CI and quality gates](ci-and-quality-gates) | [#1](https://github.com/tcivie/eepview/pull/1) |
