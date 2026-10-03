@@ -34,6 +34,7 @@ This wiki is generated from docs/wiki in the repository. Edit it there, in a PR.
 | IPC contract | shipped | [IPC contract](ipc-contract) | [#29](https://github.com/tcivie/eepview/pull/29) |
 | Router console | in progress | [Router console](router-console) | [#54](https://github.com/tcivie/eepview/pull/54), console tab [#76](https://github.com/tcivie/eepview/pull/76), statistics [#78](https://github.com/tcivie/eepview/pull/78) |
 | No-leak architecture | shipped | [No-leak architecture](no-leak-architecture) | [#29](https://github.com/tcivie/eepview/pull/29) |
+| Links, menus and shortcuts | shipped | [Links, menus and shortcuts](links-and-shortcuts) | [#77](https://github.com/tcivie/eepview/pull/77) |
 | Diagnostics and bug reports | in progress | [Diagnostics and bug reports](diagnostics-and-bug-reports) | [#56](https://github.com/tcivie/eepview/pull/56) |
 | Site icons | shipped | [Site icons](site-icons) | [#53](https://github.com/tcivie/eepview/pull/53) |
 | Robustness tests | in progress | [Robustness tests](robustness-tests) | [#52](https://github.com/tcivie/eepview/pull/52) |
