@@ -14,10 +14,18 @@ This wiki is generated from docs/wiki in the repository. Edit it there, in a PR.
 | Coverage | in progress | [Coverage](coverage) | [branch ci/coverage](https://github.com/tcivie/eepview/tree/ci/coverage) |
 | Brand | in progress | [Brand](brand) | [#11](https://github.com/tcivie/eepview/pull/11) |
 
-## Links
+## Project
 
-- [ADRs](https://github.com/tcivie/eepview/blob/main/docs/adr/)
-- [Roadmap](https://github.com/tcivie/eepview/blob/main/ROADMAP.md)
-- [Going public](https://github.com/tcivie/eepview/blob/main/docs/going-public.md)
+- [Roadmap](roadmap)
+- [Decisions](decisions)
+- [Going public](going-public)
+
+## Policies
+
+- [README](https://github.com/tcivie/eepview/blob/main/README.md)
 - [Security policy](https://github.com/tcivie/eepview/blob/main/SECURITY.md)
 - [Contributing](https://github.com/tcivie/eepview/blob/main/CONTRIBUTING.md)
+- [Code of conduct](https://github.com/tcivie/eepview/blob/main/CODE_OF_CONDUCT.md)
+- [Changelog](https://github.com/tcivie/eepview/blob/main/CHANGELOG.md)
+- [AGENTS.md](https://github.com/tcivie/eepview/blob/main/AGENTS.md)
+- [License](https://github.com/tcivie/eepview/blob/main/LICENSE)
